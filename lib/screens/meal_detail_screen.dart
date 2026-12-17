@@ -208,7 +208,7 @@ class _MealDetailScreenState extends State<MealDetailScreen> {
                         Text(
                           meal.area,
                           style: const TextStyle(
-                            color: Color(0xFF777D79),
+                            color: Colors.red,
                             fontSize: 12,
                           ),
                         ),
